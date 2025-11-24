@@ -1,0 +1,93 @@
+body {
+  background: #000;
+  color: #fff;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+.meal-card {
+  background: #111;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+  color: inherit;
+  position: relative;
+  width: 100%;
+}
+
+.meal-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.meal-card h5 {
+  margin: 8px;
+  font-size: 16px;
+  color: #fff;
+  text-align: center;
+}
+
+a.meal-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.info-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  transform: translateY(100%);
+  transition: transform 0.6s ease, opacity 0.35s ease;
+  border-radius: 10px;
+  opacity: 0;
+}
+
+.meal-card:hover .info-overlay {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.info-overlay h5 {
+  margin: 0;
+  font-size: 20px;
+  color: #000;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .meal-card {
+    height: 400px;
+  }
+
+  .meal-card img {
+    height: 100%;
+  }
+
+  .info-overlay h5 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 575px) {
+  .meal-card {
+    height: 450px;
+  }
+
+  .meal-card img {
+    height: 100%;
+  }
+
+  .info-overlay h5 {
+    font-size: 16px;
+  }
+}

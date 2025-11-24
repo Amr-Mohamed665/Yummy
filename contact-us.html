@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yummy</title>
+
+    <!--^ MAIN FONT  -->
+
+    <!--? Font Awesome  stylesheet -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+
+    <!--~ BootStrap  Stylesheet -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+
+    <!--^ Main Stylesheet -->
+    <link rel="stylesheet" href="./css/contact-us.css" />
+
+    <!--& Media Query stylesheet -->
+    <link rel="stylesheet" href="./css/media.css" />
+  </head>
+  <body class="body-content">
+    <div class="ms-5 mt-5 px-5 fs-1">
+      <button
+        class="menu-button btn btn-dark mx-5 fs-2 p-2"
+        type="button"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasWithBothOptions"
+        aria-controls="offcanvasWithBothOptions"
+      >
+        Menu
+      </button>
+    </div>
+
+    <div
+      class="offcanvas offcanvas-start"
+      data-bs-scroll="true"
+      tabindex="-1"
+      id="offcanvasWithBothOptions"
+      aria-labelledby="offcanvasWithBothOptionsLabel"
+    >
+      <div class="offcanvas-header bg-dark text-white">
+        <h5
+          class="offcanvas-title mx-auto text-center fs-2"
+          id="offcanvasWithBothOptionsLabel"
+        >
+          Yummy Menu
+        </h5>
+        <button
+          type="button"
+          class="btn-close bg-white me-1"
+          data-bs-dismiss="offcanvas"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="offcanvas-body bg-dark">
+        <nav
+          id="sidebar"
+          class="sidebar collapsed bg-dark text-white d-flex justify-content-between flex-column align-items-center"
+        >
+          <div class="p-4 d-flex justify-content-center align-items-center">
+            <ul class="list-unstyled components">
+              <img class="w-50 mb-2" src="./images/logo (1).png" />
+              <li class="my-4">
+                <a href="search.html" class="text-white text-decoration-none"
+                  >Search</a
+                >
+              </li>
+              <li class="my-4">
+                <a
+                  href="categories.html"
+                  class="text-white text-decoration-none"
+                  >Categories</a
+                >
+              </li>
+              <li class="my-4">
+                <a href="areas.html" class="text-white text-decoration-none"
+                  >Areas</a
+                >
+              </li>
+              <li class="my-4">
+                <a
+                  href="ingredients.html"
+                  class="text-white text-decoration-none"
+                  >Ingredients</a
+                >
+              </li>
+
+              <li class="my-4">
+                <a
+                  href="contact-us.html"
+                  class="text-white text-decoration-none"
+                  >Contact Us</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="my-4">
+            <footer>
+              <i class="fa-brands fa-facebook"></i>
+              <i class="fa-brands fa-twitter"></i>
+              <i class="fa-solid fa-globe"></i>
+              <p>
+                Copyright Â© 2019 All Rights <br />
+                Reserved.
+              </p>
+            </footer>
+          </div>
+        </nav>
+      </div>
+    </div>
+
+    <!-- FORM -->
+    <div class="form-content">
+      <form class="contact-container text-center p-5 rounded-2">
+        <div class="row mb-3">
+          <div class="col-md-6 mb-2">
+            <input
+              type="text"
+              id="name"
+              class="form-control"
+              placeholder="Enter your Name"
+            />
+            <p class="errorMsg d-none p-2 rounded-2 mt-2">
+              Name must contain only letters (3-20 characters).
+            </p>
+          </div>
+
+          <div class="col-md-6 mb-2">
+            <input
+              type="email"
+              id="email"
+              class="form-control"
+              placeholder="Enter your Email"
+            />
+            <p class="errorMsg d-none p-2 rounded-2 mt-2">
+              Enter a valid email address.
+            </p>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-md-6 mb-2">
+            <input
+              type="text"
+              id="phone"
+              class="form-control"
+              placeholder="Enter your Phone"
+            />
+            <p class="errorMsg d-none p-2 rounded-2 mt-2">
+              Enter a valid phone number (10-12 digits).
+            </p>
+          </div>
+
+          <div class="col-md-6 mb-2">
+            <input
+              type="number"
+              id="age"
+              class="form-control"
+              placeholder="Enter your Age"
+            />
+            <p class="errorMsg d-none p-2 rounded-2 mt-2">Enter a valid age.</p>
+          </div>
+        </div>
+
+        <div class="row mb-4">
+          <div class="col-md-6 mb-2">
+            <input
+              type="password"
+              id="password"
+              class="form-control"
+              placeholder="Enter your Password"
+            />
+            <p class="errorMsg d-none p-2 rounded-2 mt-2">
+              Password must be at least 8 characters, include letters and
+              numbers.
+            </p>
+          </div>
+
+          <div class="col-md-6 mb-2">
+            <input
+              type="password"
+              id="repassword"
+              class="form-control"
+              placeholder="Re-enter your Password"
+            />
+            <p class="errorMsg d-none p-2 rounded-2 mt-2">
+              Passwords do not match.
+            </p>
+          </div>
+        </div>
+
+        <div class="d-flex justify-content-center">
+          <button type="button" id="submitBtn" class="btn btn-outline-danger">
+            Submit
+          </button>
+        </div>
+      </form>
+    </div>
+    <script src="./js/bootstrap.bundle.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="./js/contact-us.js"></script>
+  </body>
+</html>
